@@ -1,0 +1,6 @@
+index.html
+package.json
+vite.config.js
+.gitignore
+src/main.jsx
+src/App.jsx
